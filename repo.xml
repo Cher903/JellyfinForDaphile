@@ -11,7 +11,10 @@
 	Maintenance notes:
 	  - version must match <version> in Jellyfin/install.xml (currently 0.1.0).
 	  - After each release update the sha="..." attribute:
-	        sha256sum jellyfin_daphile_plugin.zip
+	        sha1sum jellyfin_daphile_plugin.zip
+	    IMPORTANT: LMS verifies the digest with SHA-1 (Digest::SHA1 in
+	    Slim/Utils/PluginDownloader.pm), NOT SHA-256. A SHA-256 digest here
+	    always fails the check and the plugin silently won't install.
 	    LMS then verifies the archive before installing; if the digest does
 	    not match the file on the server, installation is refused.
 	  - desc is plain text here (per language), not a string key: the plugin's
@@ -28,7 +31,7 @@
 			maxTarget="9.*"
 			creator="Jellyfin LMS plugin contributors"
 			link="https://github.com/Cher903/JellyfinForDaphile"
-			sha="08281ec7697521390d6af3cca900fd1eae064d6102d73882aff14921aa8b03b8">
+			sha="0141e440e9ce733b325681443581263b68b41cab">
 			<title lang="EN">Jellyfin</title>
 			<desc lang="EN">Browse and play the music library of your Jellyfin server.</desc>
 			<desc lang="RU">Просмотр и воспроизведение музыкальной библиотеки сервера Jellyfin.</desc>
