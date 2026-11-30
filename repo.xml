@@ -16,8 +16,12 @@
 	    as SHA-1 (Digest::SHA1 in Slim/Utils/PluginDownloader.pm), NOT
 	    SHA-256. A SHA-256 digest here always fails and the install is
 	    silently refused.
-	  - The <name> attribute must match the plugin identifier in
-	    Jellyfin/install.xml (currently PLUGIN_JELLYFIN).
+	  - The <name> attribute must be the MODULE-derived plugin id LMS uses
+	    internally (install.xml <module> Plugins::Jellyfin::Plugin -> "Jellyfin").
+	    Using any other id (e.g. the string token PLUGIN_JELLYFIN) makes LMS
+	    believe the plugin is never installed: the entry gets hidden after the
+	    first checkbox tick and LMS may try to uninstall the installed copy on
+	    every settings page load.
 	  - version must match <version> in Jellyfin/install.xml (currently 0.1.0).
 	    After each release update the sha: sha1sum jellyfin_daphile_plugin.zip
 	  - desc is plain text here (per language), not a string key: the plugin's
@@ -28,8 +32,8 @@
 		<title lang="EN">Jellyfin plugin repository</title>
 	</details>
 	<plugins>
-		<plugin name="PLUGIN_JELLYFIN"
-			version="0.1.0"
+		<plugin name="Jellyfin"
+			version="0.1.1"
 			minTarget="8.0"
 			maxTarget="9.*"
 			creator="Jellyfin LMS plugin contributors">
@@ -39,7 +43,7 @@
 			<desc lang="DE">Durchsuche und spiele die Musikbibliothek deines Jellyfin-Servers.</desc>
 			<url>https://raw.githubusercontent.com/Cher903/JellyfinForDaphile/main/jellyfin_daphile_plugin.zip</url>
 			<link>https://github.com/Cher903/JellyfinForDaphile</link>
-			<sha>0141e440e9ce733b325681443581263b68b41cab</sha>
+			<sha>039fcc3bde993d4aefaf5291bb33d42b6c3f853d</sha>
 		</plugin>
 	</plugins>
 </extensions>
