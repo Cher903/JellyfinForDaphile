@@ -1,0 +1,131 @@
+# String file for the Jellyfin plugin
+
+PLUGIN_JELLYFIN
+	DE	Jellyfin
+	EN	Jellyfin
+	RU	Jellyfin
+
+PLUGIN_JELLYFIN_DESC
+	DE	Durchsuche und spiele die Musikbibliothek deines Jellyfin-Servers.
+	EN	Browse and play the music library of your Jellyfin server.
+	RU	Просмотр и воспроизведение музыкальной библиотеки сервера Jellyfin.
+
+PLUGIN_JELLYFIN_NOT_CONFIGURED
+	DE	Bitte Jellyfin-Server und Zugangsdaten in den Einstellungen konfigurieren (LMS-Weboberfläche -> Einstellungen -> Erweitert -> Jellyfin).
+	EN	Please configure the Jellyfin server and credentials in the plugin settings (LMS web UI -> Settings -> Advanced -> Jellyfin).
+	RU	Укажите адрес сервера Jellyfin и данные для входа в настройках плагина (веб-интерфейс LMS -> Настройки -> Дополнительно -> Jellyfin).
+
+PLUGIN_JELLYFIN_ERROR
+	DE	Fehler: %s
+	EN	Error: %s
+	RU	Ошибка: %s
+
+PLUGIN_JELLYFIN_ERROR_AUTH
+	DE	Anmeldung fehlgeschlagen: prüfe Serveradresse, Benutzername und Passwort (oder verwende einen API-Key).
+	EN	Login failed: check the server address, username and password (or use an API key instead).
+	RU	Не удалось войти: проверьте адрес сервера, имя пользователя и пароль (или используйте API-ключ).
+
+PLUGIN_JELLYFIN_ERROR_CONNECT
+	DE	Server nicht erreichbar.
+	EN	Could not reach the Jellyfin server.
+	RU	Сервер Jellyfin недоступен.
+
+PLUGIN_JELLYFIN_ERROR_RESPONSE
+	DE	Unerwartete Antwort vom Server.
+	EN	Unexpected response from the Jellyfin server.
+	RU	Неожиданный ответ от сервера Jellyfin.
+
+PLUGIN_JELLYFIN_ERROR_NOSERVER
+	DE	Keine Serveradresse konfiguriert.
+	EN	No server address configured.
+	RU	Адрес сервера не задан.
+
+PLUGIN_JELLYFIN_ALBUMS
+	DE	Alben
+	EN	Albums
+	RU	Альбомы
+
+PLUGIN_JELLYFIN_ARTISTS
+	DE	Künstler
+	EN	Artists
+	RU	Исполнители
+
+PLUGIN_JELLYFIN_GENRES
+	DE	Genres
+	EN	Genres
+	RU	Жанры
+
+PLUGIN_JELLYFIN_ALL_SONGS
+	DE	Alle Titel
+	EN	All songs
+	RU	Все треки
+
+PLUGIN_JELLYFIN_RECENTLY_ADDED
+	DE	Kürzlich hinzugefügt
+	EN	Recently added
+	RU	Недавно добавленное
+
+PLUGIN_JELLYFIN_PLAYLISTS
+	DE	Playlists
+	EN	Playlists
+	RU	Плейлисты
+
+PLUGIN_JELLYFIN_SEARCH
+	DE	Suchen
+	EN	Search
+	RU	Поиск
+
+PLUGIN_JELLYFIN_SERVER_URL
+	DE	Server-URL
+	EN	Jellyfin server URL
+	RU	Адрес сервера Jellyfin
+
+PLUGIN_JELLYFIN_SERVER_URL_DESC
+	DE	z.B. http://192.168.1.10:8096
+	EN	e.g. http://192.168.1.10:8096
+	RU	Например, http://192.168.1.10:8096
+
+PLUGIN_JELLYFIN_USERNAME
+	DE	Benutzername
+	EN	Username
+	RU	Имя пользователя
+
+PLUGIN_JELLYFIN_USERNAME_DESC
+	DE	Kann leer bleiben, wenn ein API-Key verwendet wird.
+	EN	Can be left empty when using an API key.
+	RU	Можно не заполнять, если используется API-ключ.
+
+PLUGIN_JELLYFIN_PASSWORD
+	DE	Passwort
+	EN	Password
+	RU	Пароль
+
+PLUGIN_JELLYFIN_PASSWORD_DESC
+	DE	Kann leer bleiben, wenn ein API-Key verwendet wird.
+	EN	Can be left empty when using an API key.
+	RU	Можно не заполнять, если используется API-ключ.
+
+PLUGIN_JELLYFIN_APIKEY
+	DE	API-Key (optional)
+	EN	API key (optional)
+	RU	API-ключ (необязательно)
+
+PLUGIN_JELLYFIN_APIKEY_DESC
+	DE	Alternative zu Benutzername/Passwort: In Jellyfin unter Dashboard -> API-Keys erstellen.
+	EN	Alternative to username/password: create one in Jellyfin under Dashboard -> API Keys.
+	RU	Альтернатива логину/паролю: создайте ключ в Jellyfin (Панель управления -> Ключи API).
+
+PLUGIN_JELLYFIN_BITRATE
+	DE	Max. Bitrate
+	EN	Maximum streaming bitrate
+	RU	Максимальный битрейт потока
+
+PLUGIN_JELLYFIN_BITRATE_DESC
+	DE	Original bedeutet: Datei wird ohne Transkodierung direkt gestreamt, wenn der Spieler sie unterstützt.
+	EN	Original means the file is streamed as-is when the player supports it, otherwise Jellyfin transcodes.
+	RU	«Оригинал» — файл передаётся как есть, если плеер его поддерживает; иначе Jellyfin перекодирует.
+
+PLUGIN_JELLYFIN_BITRATE_ORIGINAL
+	DE	Original
+	EN	Original
+	RU	Оригинал

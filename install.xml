@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<extension>
+    <name>PLUGIN_JELLYFIN</name>
+    <module>Plugins::Jellyfin::Plugin</module>
+    <version>0.1.0</version>
+    <description>PLUGIN_JELLYFIN_DESC</description>
+    <creator>Jellyfin LMS plugin contributors</creator>
+    <email>nobody@example.com</email>
+    <defaultState>enabled</defaultState>
+    <homepageURL>https://github.com/jellyfin/jellyfin</homepageURL>
+    <icon>plugins/Jellyfin/html/images/icon.png</icon>
+    <optionsURL>plugins/Jellyfin/settings/basic.html</optionsURL>
+    <type>2</type>
+    <targetApplication>
+        <id>Logitech Media Server</id>
+        <minVersion>8.0</minVersion>
+        <maxVersion>9+</maxVersion>
+    </targetApplication>
+</extension>
