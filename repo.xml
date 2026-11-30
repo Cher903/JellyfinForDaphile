@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<!--
+	Third-party repository manifest for the Jellyfin plugin (LMS / Daphile).
+
+	The archive is hosted in the GitHub repository:
+	  https://github.com/Cher903/JellyfinForDaphile
+	The downloadURL below points to the raw GitHub file, which works as-is
+	with LMS "Additional repositories" (add the URL of this repo.xml under
+	Settings -> Plugins -> "Additional repositories").
+
+	Maintenance notes:
+	  - version must match <version> in Jellyfin/install.xml (currently 0.1.0).
+	  - After each release update the sha="..." attribute:
+	        sha256sum jellyfin_daphile_plugin.zip
+	    LMS then verifies the archive before installing; if the digest does
+	    not match the file on the server, installation is refused.
+	  - desc is plain text here (per language), not a string key: the plugin's
+	    strings.txt is not available to LMS before the plugin is installed.
+-->
+<extensions>
+	<details>
+		<title lang="EN">Jellyfin for LMS / Daphile</title>
+	</details>
+	<plugins>
+		<plugin name="PLUGIN_JELLYFIN"
+			version="0.1.0"
+			minTarget="8.0"
+			maxTarget="9.*"
+			creator="Jellyfin LMS plugin contributors"
+			link="https://github.com/Cher903/JellyfinForDaphile"
+			sha="08281ec7697521390d6af3cca900fd1eae064d6102d73882aff14921aa8b03b8">
+			<title lang="EN">Jellyfin</title>
+			<desc lang="EN">Browse and play the music library of your Jellyfin server.</desc>
+			<desc lang="RU">Просмотр и воспроизведение музыкальной библиотеки сервера Jellyfin.</desc>
+			<desc lang="DE">Durchsuche und spiele die Musikbibliothek deines Jellyfin-Servers.</desc>
+			<downloadURL>https://raw.githubusercontent.com/Cher903/JellyfinForDaphile/main/jellyfin_daphile_plugin.zip</downloadURL>
+		</plugin>
+	</plugins>
+</extensions>
