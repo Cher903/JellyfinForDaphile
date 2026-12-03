@@ -22,7 +22,7 @@
 	    believe the plugin is never installed: the entry gets hidden after the
 	    first checkbox tick and LMS may try to uninstall the installed copy on
 	    every settings page load.
-	  - version must match <version> in Jellyfin/install.xml (currently 0.2.0).
+	  - version must match <version> in Jellyfin/install.xml (currently 0.2.1).
 	    After each release update the sha: sha1sum jellyfin_daphile_plugin.zip
 	  - desc is plain text here (per language), not a string key: the plugin's
 	    strings.txt is not available to LMS before the plugin is installed.
@@ -33,7 +33,7 @@
 	</details>
 	<plugins>
 		<plugin name="Jellyfin"
-			version="0.2.0"
+			version="0.2.1"
 			minTarget="8.0"
 			maxTarget="9.*"
 			creator="Jellyfin LMS plugin contributors">
@@ -41,9 +41,9 @@
 			<desc lang="EN">Browse and play the music library of your Jellyfin server.</desc>
 			<desc lang="RU">Просмотр и воспроизведение музыкальной библиотеки сервера Jellyfin.</desc>
 			<desc lang="DE">Durchsuche und spiele die Musikbibliothek deines Jellyfin-Servers.</desc>
-			<url>https://raw.githubusercontent.com/Cher903/JellyfinForDaphile/main/jellyfin_daphile_plugin_0.2.0.zip</url>
+			<url>https://raw.githubusercontent.com/Cher903/JellyfinForDaphile/main/jellyfin_daphile_plugin_0.2.1.zip</url>
 			<link>https://github.com/Cher903/JellyfinForDaphile</link>
-			<sha>95acc7504ecece53ebb4d9c7f76b3ac07ac3719e</sha>
+			<sha>f2c323fd4e898e68c6d4a19359843212c73e1ec3</sha>
 		</plugin>
 	</plugins>
 </extensions>
